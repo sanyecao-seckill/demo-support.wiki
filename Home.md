@@ -46,3 +46,8 @@ CREATE TABLE `seckill_activity` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8 COMMENT='秒杀活动表';
 ```
+
+### 商品表初始化一条数据SQL：
+```
+INSERT INTO `seckill`.`product_info` (`id`, `product_id`, `product_name`, `picture_url`, `product_price`, `create_time`, `creator`, `tag`) VALUES ('2', '20002002', '荣耀V40手机', '/images/product.jpg', '1298.00', '2021-08-18 00:00:00', 'system', '2');
+```
