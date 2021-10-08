@@ -16,7 +16,7 @@ CREATE TABLE `order_record` (
   `order_time` datetime DEFAULT NULL COMMENT '下单时间',
   `order_status` int(11) DEFAULT NULL COMMENT '订单状态',
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=20 DEFAULT CHARSET=utf8 COMMENT='订单表';
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8 COMMENT='订单表';
 
 
 CREATE TABLE `product_info` (
@@ -29,7 +29,7 @@ CREATE TABLE `product_info` (
   `creator` varchar(45) DEFAULT NULL COMMENT '创建人',
   `tag` int(11) DEFAULT '1' COMMENT '标识  1：正常商品，2：秒杀商品 3：预约商品',
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8 COMMENT='商品信息表';
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8 COMMENT='商品信息表';
 
 
 CREATE TABLE `seckill_activity` (
@@ -44,5 +44,5 @@ CREATE TABLE `seckill_activity` (
   `activity_picture_url` varchar(128) DEFAULT NULL COMMENT '活动商品图片',
   `activity_price` decimal(11,2) DEFAULT '0.00' COMMENT '活动价格',
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=29 DEFAULT CHARSET=utf8 COMMENT='秒杀活动表';
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8 COMMENT='秒杀活动表';
 ```
